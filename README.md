@@ -8,7 +8,7 @@
 > **Official repository** for the paper:  
 > *"Zero-Knowledge GPV-Based Authentication Framework for Content Delivery Networks"*  
 > Published in **MDPI Cryptography** · Manuscript ID: `cryptography-4269413`  
-> **Authors:** Dhavan · Dr. K. V. Ramana · Department of Computer Science and Systems Engineering, Andhra University, Visakhapatnam, India
+> **Authors:** Tahera Begum · Dr. K. V. Ramana · Department of Computer Science and Systems Engineering, Andhra University, Visakhapatnam, India
 
 ---
 
@@ -155,9 +155,9 @@ latexmk -pdf main.tex
 If you use this work, please cite:
 
 ```bibtex
-@article{dhavan2025zkgpvcdn,
+@article{Tahera2025zkgpvcdn,
   title     = {Zero-Knowledge GPV-Based Authentication Framework for Content Delivery Networks},
-  author    = {Dhavan and Ramana, K. V.},
+  author    = {Tahera and Ramana, K. V.},
   journal   = {Cryptography},
   publisher = {MDPI},
   year      = {2025},
@@ -176,7 +176,7 @@ The paper text and figures remain under MDPI's open-access CC BY 4.0 license upo
 
 ## Contact
 
-**Dhavan**  
+**Tahera Begum**  
 Department of Computer Science and Systems Engineering  
 Andhra University, Visakhapatnam, India  
 Supervisor: Dr. K. V. Ramana
